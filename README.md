@@ -21,7 +21,7 @@ This template runs the linuxserver.io Baby Buddy image as a single Railway servi
 ### Deployment Dependencies
 
 - [Baby Buddy documentation](https://docs.baby-buddy.net/)
-- [Home Assistant integration](https://www.home-assistant.io/integrations/babybuddy/)
+- [Home Assistant integration](https://github.com/jcgoette/baby_buddy_homeassistant)
 - [linuxserver.io image docs](https://docs.linuxserver.io/images/docker-babybuddy/)
 
 ### Implementation Details
